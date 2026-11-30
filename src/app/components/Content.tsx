@@ -1,26 +1,24 @@
 // src/app/components/Content.tsx
+import { useState } from "react";
 import "./Content.css";
 import HeroInfo from "./HeroInfo";
 import heroesList from "@/shared/heroes";
 
 export default function Content() {
+  const [listOfHeroes, setListOfHeroes] = useState(heroesList);
+
   return (
     <main className="content">
       <h2 className="content-title">Top-3 Herois</h2>
-      <section className="cards">
-        <HeroInfo
-          imagem="https://upload.wikimedia.org/wikipedia/en/3/35/Supermanflying.png"
-          nome="Super-Homem"
-        />
-        <HeroInfo
-          imagem="https://upload.wikimedia.org/wikipedia/commons/6/60/Batman_in_Justice_League_TV_series.png"
-          nome="Batman"
-        />
-        <HeroInfo
-          imagem="https://upload.wikimedia.org/wikipedia/pt/5/59/Iron_Man_%282020%29.png"
-          nome="Homem de Ferro"
-        />
-      </section>
+      <div className="cards">
+        {listOfHeroes.map((hero) => (
+            <HeroInfo 
+              key={hero.id} 
+              nome={HeroInfo.name} 
+              imagem={hero.image}
+            />
+        ))}
+      </div>
     </main>
   );
 }
