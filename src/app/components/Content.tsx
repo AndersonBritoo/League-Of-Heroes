@@ -1,6 +1,7 @@
 // src/app/components/Content.tsx
 import "./Content.css";
 import HeroInfo from "./HeroInfo";
+import heroesList from "@/shared/heroes";
 
 export default function Content() {
   return (
