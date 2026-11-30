@@ -1,0 +1,13 @@
+/* .\leagueofheroes\src\app\components\Footer.css */
+
+.footer {
+    background-color: #5bc8fa;
+    color: white;
+    text-align: center;
+    font-size: 11px;
+    padding: 4px 0;
+}
+
+.footer p {
+    margin: 0;
+}

@@ -1,0 +1,38 @@
+/* .\leagueofheroes\src\app\components\Content.css */
+
+.content {
+    flex: 1; /* ocupa o espaÃ§o livre e empurra o footer para baixo */
+    padding: 16px;
+}
+
+.content-title {
+    text-align: center;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.cards {
+    display: flex;
+    gap: 16px;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: center;
+}
+
+.card img {
+    display: block;
+    margin: 0 auto 6px;
+    height: 110px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.card p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 12px;
+}
